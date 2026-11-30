@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0575-distribute-candies](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0575-distribute-candies) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0412-fizz-buzz) |
 | [0541-reverse-string-ii](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0541-reverse-string-ii) |
