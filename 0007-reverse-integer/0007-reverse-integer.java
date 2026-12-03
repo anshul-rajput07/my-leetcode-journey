@@ -1,6 +1,5 @@
 class Solution {
     public int reverse(int x) {
-        int n = x;
         int ans = 0;
         int max_int = 2147483647;
         int min_int = -2147483648;
