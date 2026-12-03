@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/1952-three-divisors) |
 | [2396-strictly-palindromic-number](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2413-smallest-even-multiple) |
+| [2485-find-the-pivot-integer](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3024-type-of-triangle](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3024-type-of-triangle) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/1480-running-sum-of-1d-array) |
+| [2485-find-the-pivot-integer](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2485-find-the-pivot-integer) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3364-minimum-positive-sum-subarray) |
 ## Stack
 |  |
