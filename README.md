@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3146-permutation-difference-between-two-strings](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3174-clear-digits](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Two Pointers
 |  |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3174-clear-digits](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Polygons
 |  |
 | ------- |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3174-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anshul-rajput07/my-leetcode-journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
