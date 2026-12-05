@@ -5,10 +5,8 @@ class Solution {
         for(char i : s.toCharArray()){
             if(st.isEmpty()){
                 st.push(i);
-            }else if((i == 'z' && st.peek() == 'a') || (i == 'a' && st.peek() == 'z')){
-                st.pop();
             }
-            else if((i == (char)(st.peek() + 1)) || (i == (char)(st.peek() - 1))){
+            else if(Math.abs(st.peek() - i) == 1 || Math.abs(st.peek() - i) == 25){
                 st.pop();
             }else{
                 st.push(i);
