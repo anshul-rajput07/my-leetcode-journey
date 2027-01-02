@@ -1,7 +1,7 @@
 class Solution {
     public int secondHighest(String s) {
-        int max1 = Integer.MIN_VALUE;
-        int max2 = Integer.MIN_VALUE;
+        int max1 = -1;
+        int max2 = -1;
         for(char ch : s.toCharArray()){
             int num = ch - '0';
             if(num <= 9 && num >= 0){
@@ -13,9 +13,7 @@ class Solution {
                 }
             }
         }
-        if(max2 != Integer.MIN_VALUE){
-            return max2;
-        }
-        return -1;
+        
+        return max2;
     }
 }
